@@ -1,5 +1,7 @@
 # 学习通自动答题脚本 · 自动刷课脚本（智能自动答题助手）
 
+> **官网直达（青畈小站）**：[https://xspirt.online](https://xspirt.online) ｜ [下载与脚本介绍](https://xspirt.online/portal/resource/chaoxing-script/) ｜ [保姆级安装使用教程](https://xspirt.online/portal/guide/chaoxing-guide/)
+
 > **超星学习通 / Chaoxing / Xuexitong 自动刷课脚本 + 自动答题脚本**，油猴（Tampermonkey）用户脚本。
 > 视频倍速自动刷课、章节任务点自动完成、作业与考试自动答题，内置 13 家 AI 大模型自动作答，并支持自建题库融合。
 >
